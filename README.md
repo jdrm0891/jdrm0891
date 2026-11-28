@@ -1,6 +1,6 @@
 # ¡Hola! Mi nombre es Juan David Restrepo 👋
 
-### Ingeniero de Datos | Business Intelligence | IA
+### Data Engineer | SQL | Python | dbt | PostgreSQL | Power BI/Fabric
 
 Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería de Datos, Business Intelligence, automatización de procesos e Inteligencia Artificial aplicada al negocio. Experiencia en sectores e industrias como: Servicios, Telecomunicaciones, BPO, Entretenimiento, Tecnologias de Informacion y Manufactura.
 
@@ -45,16 +45,16 @@ Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería
 
 * Más de 9 años en tecnología y operaciones.
 * Liderazgo de equipos de hasta 18 colaboradores.
-* Desarrollo de soluciones de Business Intelligence.
-* Implementación de automatizaciones y procesos ETL.
-* Diseño de indicadores y modelos analíticos para toma de decisiones.
-* Optimización de procesos operativos mediante datos.
+* Arquitectura y desarrollo de pipelines ETL/ELT, asegurando la ingesta, transformación y disponibilidad de datos a escala.
+* Automatización de flujos de datos y orquestación de procesos críticos para garantizar la calidad e integridad de la información.
+* Modelado de datos y Data Warehousing (esquemas dimensionales/analíticos) para habilitar soluciones de Business Intelligence y analítica avanzada.
+* Optimización de procesos operativos mediante la integración de fuentes de datos y el despliegue de métricas en tiempo real.
 
 ---
 
 ## Actualmente aprendiendo
 
-* AI Engineering
+* Cloud
 * MLOps
 * Azure
 
@@ -65,8 +65,6 @@ Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería
 Convertirme en un referente en Ingeniería de Datos e Inteligencia Artificial aplicada al negocio, desarrollando plataformas escalables que integren datos, automatización y agentes inteligentes para generar valor real en las organizaciones.
 
 ---
-
-## Proyecto Destacado
 
 ### Plataforma de Datos
 
