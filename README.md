@@ -51,6 +51,10 @@ Ingeniero de Sistemas, con +9 años de experiencia, especializado en Ingeniería
 * Optimización de procesos operativos mediante la integración de fuentes de datos y el despliegue de métricas en tiempo real.
 
 ---
+## Proyectos actuales
+
+https://github.com/jdrm0891/kooll-data-platform
+---
 
 ## Actualmente aprendiendo
 
